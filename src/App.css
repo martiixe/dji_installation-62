@@ -1,0 +1,36 @@
+:root {
+  --scp-dark: #0a0a0a;
+  --scp-red: #c41e3a;
+  --scp-gold: #d4af37;
+  --scp-slate: #2a2a3e;
+  --scp-light: #f5f5f5;
+}
+
+body {
+  background-color: var(--scp-dark);
+  color: var(--scp-light);
+  font-family: 'Arial', sans-serif;
+}
+
+.scp-border {
+  border: 2px solid var(--scp-gold);
+}
+
+.scp-header {
+  background: linear-gradient(135deg, var(--scp-slate) 0%, var(--scp-dark) 100%);
+  border-bottom: 3px solid var(--scp-gold);
+}
+
+.grade-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: var(--scp-red);
+  color: white;
+  border-radius: 0.25rem;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+.notification-sound {
+  display: none;
+}
